@@ -1,0 +1,7 @@
+numpy
+Pillow
+PyYAML
+tensorboardX
+matplotlib
+opencv-python
+tqdm

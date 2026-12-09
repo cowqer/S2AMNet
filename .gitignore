@@ -1,0 +1,15 @@
+log*/
+vis*/
+checkpoints/
+data/
+__pycache__/
+.pytest_cache/
+.history/
+.deep-copilot/
+.vscode/
+.idea/
+*.pkl
+*.pth
+*.pt
+*.tmp
+*.pyc
