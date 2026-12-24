@@ -1,6 +1,6 @@
 # S2AM-Net
 
-Official PyTorch implementation of **S²AM-Net: Structure-semantic SAM-guided Network for Few-Shot Segmentation in Mining Areas**.
+Official PyTorch implementation of **[S²AM-Net: Structure-semantic SAM-guided Network for Few-Shot Segmentation in Mining Areas](https://www.sciencedirect.com/science/article/abs/pii/S0924271626006489)**.
 
 ## Data
 
@@ -54,3 +54,16 @@ python plot_metrics.py logs/S2AM-Net_res50_dm_0/train_TIMESTAMP/metrics.csv
 ```
 
 Replace `train_TIMESTAMP` with the run directory printed at startup. Each training run saves `config.yaml`, `log.txt`, `metrics.csv`, TensorBoard events, and `best.pth` under `logs/<config>/<run>/`. Evaluation writes `results.json` (in percentage IoU) and optional `visualizations/` panels in its own run directory.
+
+## CITE
+@article{CUI2027765,
+title = {S2AM-Net: Structure-semantic SAM-guided Network for few-shot segmentation in mining areas},
+journal = {ISPRS Journal of Photogrammetry and Remote Sensing},
+volume = {244},
+pages = {765-779},
+year = {2027},
+issn = {0924-2716},
+doi = {https://doi.org/10.1016/j.isprsjprs.2026.12.021},
+url = {https://www.sciencedirect.com/science/article/pii/S0924271626006489},
+author = {Quan Cui and Longzhou Hu and Yan Zhou and Gaodian Zhou and Jianxun Li},
+}
